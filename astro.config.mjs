@@ -2,12 +2,13 @@
 import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { GHOST_REDIRECTS } from './src/data/ghost-redirects.mjs';
 
 // While cajondegarabatos.com still points at Ghost, the site is previewed on
 // GitHub Pages at https://gabywritescode.github.io/cajon-de-garabatos/ and
 // asks search engines not to index it. At switch-over, set PRODUCTION = true
 // (see README → "Switch-over").
-const PRODUCTION = false;
+const PRODUCTION = true;
 
 const SITE_URL = PRODUCTION ? 'https://cajondegarabatos.com' : 'https://gabywritescode.github.io';
 const BASE = PRODUCTION ? '/' : '/cajon-de-garabatos';
@@ -16,6 +17,9 @@ export default defineConfig({
   site: SITE_URL,
   base: BASE,
   trailingSlash: 'always',
+
+  // Old Ghost addresses → Substack / this site.
+  redirects: GHOST_REDIRECTS,
 
   // Spanish is the default language and lives at /; English lives under /en/.
   i18n: {

@@ -41,17 +41,24 @@ Luma sign-ups: add `lumaUrl` to a workshop in `src/data/workshops.ts`.
 
 Until switch-over, the site is served at https://gabywritescode.github.io/cajon-de-garabatos/ with `noindex` and a `Disallow: /` robots.txt, so it doesn't compete with the Ghost site in search.
 
-## Switch-over (Ghost → this site)
+## Domain (done December 2026)
 
-1. In `astro.config.mjs`, set `PRODUCTION = true` and push.
-2. GitHub → this repo → Settings → Pages → Custom domain: `cajondegarabatos.com`. Then tick **Enforce HTTPS** once the certificate is issued.
-3. Cloudflare DNS for cajondegarabatos.com: replace the Ghost records with
-   - `A` `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `CNAME` `www` → `gabywritescode.github.io`
+cajondegarabatos.com is registered at Namecheap and uses Namecheap's DNS
+(Domain List → Manage → Advanced DNS). The records for this site:
 
-   Set them to **DNS only** (grey cloud) until GitHub has issued the certificate. After that they can be proxied, with SSL mode **Full**.
-4. Cloudflare → Rules → Redirect Rules: send old Ghost post URLs to their Substack versions (a Bulk Redirect list is easiest for many posts).
-5. Search Console: add `https://cajondegarabatos.com/sitemap-index.xml`. If the Ghost site was registered as a different property, use Change of Address.
+- `A` `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+- `CNAME` `www` → `gabywritescode.github.io.`
+
+The `MX` and `TXT` records are Zoho mail: leave them alone.
+
+GitHub → Settings → Pages has the custom domain `cajondegarabatos.com` with
+**Enforce HTTPS** on. `PRODUCTION = true` in `astro.config.mjs`.
+
+Old Ghost URLs forward to Substack or to this site through
+`src/data/ghost-redirects.mjs`. Add a line there if an old link turns up that
+isn't covered.
+
+Search Console: submit `https://cajondegarabatos.com/sitemap-index.xml`.
 
 ## Running locally
 
