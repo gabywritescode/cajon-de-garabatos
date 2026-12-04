@@ -96,8 +96,8 @@ export const UI = {
     switchTitle: 'Leer en español',
     description:
       'Cajón de garabatos (“a drawer of scribbles”): a safe place to build, or rediscover, the habit of writing. A bilingual newsletter and writing workshops.',
-    heroLead: 'A drawer full of scribbles,',
-    heroEm: 'and room for yours.',
+    heroLead: 'A safe space',
+    heroEm: 'to write again.',
     heroBody:
       'A safe space for developing (or recovering) a writing practice, whether to express yourself, explore language, or give shape to a story you’ve been carrying.',
     readNewsletter: 'Read the newsletter ↗',
