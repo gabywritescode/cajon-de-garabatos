@@ -99,7 +99,7 @@ export const UI = {
     heroLead: 'A drawer full of scribbles,',
     heroEm: 'and room for yours.',
     heroBody:
-      'A safe place to build (or rediscover) the habit of writing: to let off steam, to say what you mean, or to finally get that story out of your head.',
+      'A safe space for developing (or recovering) a writing practice, whether to express yourself, explore language, or give shape to a story you’ve been carrying.',
     readNewsletter: 'Read the newsletter ↗',
     seeWorkshops: 'See workshops',
     boardTitle: 'On the board',
