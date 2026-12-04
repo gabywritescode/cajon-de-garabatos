@@ -99,7 +99,7 @@ export const UI = {
     heroLead: 'A safe space',
     heroEm: 'to write again.',
     heroBody:
-      'A safe space for developing (or recovering) a writing practice, whether to express yourself, explore language, or give shape to a story you’ve been carrying.',
+      'A place to develop (or recover) a writing practice, whether to express yourself, explore language, or give shape to a story you’ve been carrying.',
     readNewsletter: 'Read the newsletter ↗',
     seeWorkshops: 'See workshops',
     boardTitle: 'On the board',
