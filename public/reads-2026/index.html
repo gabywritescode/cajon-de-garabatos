@@ -39,6 +39,9 @@ h1{margin:0;font-size:clamp(34px,5vw,56px);line-height:1.05;font-weight:900}
 .btn.alt{background:transparent;color:var(--ink)}
 .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn:focus-visible,.opt:focus-visible,.chip:focus-visible,.card:focus-visible{outline:3px solid var(--lblue);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px 40px;align-items:center}
+.hero .fan{width:100%;height:auto;display:block}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.hero .fan{max-width:300px;margin:8px auto 0}}
 section{padding:40px 0}
 h2{margin:0 0 8px;font-size:32px;font-weight:900}
 .sub{margin:0 0 24px;color:#4a4b4b}
@@ -92,11 +95,16 @@ footer p{margin:0 0 12px}
 <header>
 <img src="img/logo.png" alt="Cajón de garabatos">
 <p style="margin:0 0 4px;font-size:14px"><a href="../lecturas-2026/" hreflang="es" lang="es">Leer en español</a></p>
+<div class="hero">
+<div>
 <h1 style="margin-top:24px">Reads I Recommended in 2026</h1>
 <p class="lede">Novels, short stories, poems and essays I recommended this year in <a href="https://cajondegarabatos.substack.com" target="_blank" rel="noopener"><em>Cajón de garabatos</em></a>. Click a card to flip it, or take the quiz to find your next read.</p>
 <div class="btns">
 <a class="btn" href="#test">Take the quiz</a>
 <button class="btn alt showall" type="button" aria-controls="cartas" aria-expanded="false">See all</button>
+</div>
+</div>
+<img class="fan" src="img/cards.png" width="520" height="420" alt="">
 </div>
 </header>
 
