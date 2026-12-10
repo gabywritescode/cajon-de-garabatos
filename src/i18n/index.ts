@@ -58,6 +58,11 @@ export const UI = {
     latestIssue: 'Último número',
     noIssue: 'Lee los últimos números en Substack.',
     readIssue: 'Leer ↗',
+    readsLabel: 'Nuevo',
+    readsTitle: 'Mis lecturas recomendadas en 2026',
+    readsBody: 'Las 33 lecturas que recomendé este año, en cartas para girar, y un test que elige tu próxima lectura.',
+    readsCta: 'Haz el test →',
+    readsPath: 'lecturas-2026/',
     // Workshops
     workshopsTitle: 'Talleres',
     workshopsLead: 'Escribir en compañía.',
@@ -111,6 +116,11 @@ export const UI = {
     latestIssue: 'Latest issue',
     noIssue: 'Read the latest issues on Substack.',
     readIssue: 'Read ↗',
+    readsLabel: 'New',
+    readsTitle: 'Reads I recommended in 2026',
+    readsBody: 'The 32 reads I recommended this year, as cards to flip, plus a quiz that picks your next read.',
+    readsCta: 'Take the quiz →',
+    readsPath: 'reads-2026/',
     workshopsTitle: 'Workshops',
     workshopsLead: 'Writing, together.',
     workshopsBody:

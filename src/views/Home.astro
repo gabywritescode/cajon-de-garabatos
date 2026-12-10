@@ -32,5 +32,20 @@ const t = UI[lang];
     <Scribble name="squiggles" class="text-green absolute right-6 -bottom-2 hidden h-20 w-36 sm:block" />
   </section>
 
+  {/* Stand-alone reading-list page in public/ (full reload: it isn't an Astro page). */}
+  <section class="mx-auto max-w-4xl px-4 pb-16 sm:px-6">
+    <a
+      href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/${t.readsPath}`}
+      data-astro-reload
+      class="group border-mist hover:border-blue bg-paper relative block rounded-sm border-2 p-6 pr-16 transition-colors hover:bg-blue/5 motion-reduce:transition-none sm:p-8 sm:pr-24"
+    >
+      <span class="font-mono text-blue text-xs font-bold tracking-[0.18em] uppercase">{t.readsLabel}</span>
+      <span class="font-display text-ink mt-2 block text-2xl font-bold group-hover:underline sm:text-3xl">{t.readsTitle}</span>
+      <span class="text-ink-soft mt-3 block max-w-xl">{t.readsBody}</span>
+      <span class="text-blue mt-4 block text-sm font-bold">{t.readsCta}</span>
+      <Scribble name="star" class="text-coral absolute top-5 right-5 h-12 w-10 rotate-12 sm:top-7 sm:right-8 sm:h-16 sm:w-13" />
+    </a>
+  </section>
+
   <Noticeboard lang={lang} />
 </BaseLayout>
