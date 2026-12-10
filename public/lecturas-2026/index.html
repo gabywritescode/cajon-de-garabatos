@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis lecturas recomendadas en 2026 · Cajón de garabatos</title>
+<meta name="claude:search" content="Interactive reading list of 33 book recommendations from 2026, shown as trading cards that flip to reveal what each book is about and why you would like it. Includes a four-question quiz that suggests a book, and filters for long reads, short reads and writing craft. Spanish-language literary newsletter companion page.">
+<meta name="description" content="Las 33 lecturas que recomendé en 2026, de Rayuela a Persépolis y Cien años de soledad, en cartas para girar y un test que elige tu próxima lectura.">
+<link rel="canonical" href="https://cajondegarabatos.com/lecturas-2026/">
+<link rel="alternate" hreflang="es" href="https://cajondegarabatos.com/lecturas-2026/">
+<link rel="alternate" hreflang="en" href="https://cajondegarabatos.com/reads-2026/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Cajón de garabatos">
+<meta property="og:title" content="Mis lecturas recomendadas en 2026 · Cajón de garabatos">
+<meta property="og:description" content="Las 33 lecturas que recomendé en 2026, de Rayuela a Persépolis y Cien años de soledad, en cartas para girar y un test que elige tu próxima lectura.">
+<meta property="og:url" content="https://cajondegarabatos.com/lecturas-2026/">
+<meta property="og:image" content="https://cajondegarabatos.com/lecturas-2026/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- GA4: paste the same Google tag snippet used on the rest of the site here -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#39579C;--ink:#272828;--paper:#F4F4F4;--green:#4C886B;--coral:#CB564D;--grey:#828891;--lblue:#6082D2;--dgreen:#41745A;--dcoral:#9F413A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Merriweather,Georgia,serif;line-height:1.5}
+a{color:var(--blue)}a:hover{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{padding:32px 0 8px}
+header img{width:180px;height:auto;display:block}
+.kicker{margin:24px 0 8px;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:700}
+h1{margin:0;font-size:clamp(34px,5vw,56px);line-height:1.05;font-weight:900}
+.lede{max-width:640px;font-size:18px;margin:18px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:inherit;font-size:16px;font-weight:700;border-radius:999px;padding:13px 24px;cursor:pointer;border:2px solid var(--ink);background:var(--ink);color:var(--paper);text-decoration:none;display:inline-block}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:focus-visible,.opt:focus-visible,.chip:focus-visible,.card:focus-visible{outline:3px solid var(--lblue);outline-offset:3px}
+section{padding:40px 0}
+h2{margin:0 0 8px;font-size:32px;font-weight:900}
+.sub{margin:0 0 24px;color:#4a4b4b}
+/* quiz */
+.quiz{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:32px;display:grid;gap:20px}
+.progress{display:flex;gap:6px}
+.progress span{height:6px;flex:1;border-radius:6px;background:#dcdedf}
+.progress span.on{background:var(--blue)}
+.qnum{margin:0;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey);font-weight:700}
+.qtext{margin:0;font-size:26px;font-weight:700;line-height:1.3}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.opt{font:inherit;font-size:16px;text-align:left;padding:16px 18px;border-radius:16px;border:2px solid #cfd2d4;background:var(--paper);color:var(--ink);cursor:pointer;min-height:56px}
+.opt:hover{border-color:var(--blue);background:#E9ECF5}
+.result{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:32px;align-items:center}
+.result .card{height:440px}
+.result h3{margin:0 0 10px;font-size:28px;font-weight:900;line-height:1.2}
+.result p{margin:0 0 18px}
+@media (max-width:700px){.result{grid-template-columns:1fr}.quiz{padding:22px}}
+/* filters + grid */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.chip{font:inherit;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+.card{position:relative;height:430px;perspective:1400px;border:0;padding:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
+.inner{position:absolute;inset:0;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.card[aria-pressed="true"] .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;background:var(--ink);padding:8px;box-shadow:0 12px 28px rgba(39,40,40,.18)}
+.back{transform:rotateY(180deg)}
+.front .art{height:62%;border-radius:14px 14px 4px 4px;display:flex;align-items:center;justify-content:center;position:relative}
+.front .art img{width:52%;height:auto}
+.badge{position:absolute;top:10px;left:10px;background:var(--paper);color:var(--ink);font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px}
+.kind{position:absolute;top:10px;right:10px;background:var(--ink);color:var(--paper);font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;border-radius:999px;padding:5px 10px}
+.plate{height:38%;margin-top:6px;border-radius:4px 4px 14px 14px;background:var(--paper);padding:14px 16px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.plate .t{margin:0;font-size:19px;font-weight:900;line-height:1.2}
+.plate .a{margin:0;font-size:15px;font-style:italic}
+.plate .g{margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#5d5f60}
+.back .paper{height:100%;border-radius:14px;background:var(--paper);padding:18px 18px 16px;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.back .bt{margin:0;font-size:15px;font-weight:900;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.lab{margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.lab.q{color:var(--blue)}.lab.p{color:var(--dgreen)}.lab.r{color:var(--dcoral)}
+.back .tx{margin:0;font-size:13.5px;line-height:1.5}
+.back .rec{margin-top:auto;font-size:12.5px;font-style:italic}
+.hint{margin:0 0 8px;font-size:14px;color:#5d5f60;font-style:italic}
+footer{padding:48px 0 64px;border-top:2px solid #dcdedf;margin-top:24px}
+footer p{margin:0 0 12px}
+@media (prefers-reduced-motion:reduce){.inner{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img src="img/logo.png" alt="Cajón de garabatos">
+<p style="margin:0 0 4px;font-size:14px"><a href="../reads-2026/" hreflang="en" lang="en">Read in English</a></p>
+<h1 style="margin-top:24px">Mis lecturas recomendadas en 2026</h1>
+<p class="lede">Novelas, cuentos, poemas y ensayos que recomendé este año en <a href="https://cajondegarabatos.substack.com" target="_blank" rel="noopener"><em>Cajón de garabatos</em></a>. Haz clic en una carta para darle la vuelta o toma el test para descubrir tu próxima lectura.</p>
+<div class="btns">
+<a class="btn" href="#test">Haz el test</a>
+<button class="btn alt showall" type="button" aria-controls="cartas" aria-expanded="false">Ver todas</button>
+</div>
+</header>
+
+<section id="test" aria-labelledby="test-h">
+<h2 id="test-h">Descubramos tu próxima lectura</h2>
+<p class="sub">Responde a estas cuatro preguntas para obtener tu recomendación.</p>
+<div class="quiz" id="quiz" aria-live="polite"></div>
+<p style="margin:20px 0 0"><button class="btn alt showall" type="button" aria-controls="cartas" aria-expanded="false">Ver todas las cartas</button></p>
+</section>
+
+<section id="cartas" aria-labelledby="cartas-h" hidden>
+<h2 id="cartas-h">Las 33 cartas</h2>
+<p class="hint">Haz clic en una carta para ver su reverso.</p>
+<div class="chips" role="group" aria-label="Filtrar lecturas">
+<button class="chip" type="button" data-f="all" aria-pressed="true">Todas</button>
+<button class="chip" type="button" data-f="largo" aria-pressed="false">Para un buen rato</button>
+<button class="chip" type="button" data-f="corto" aria-pressed="false">Para un ratito</button>
+<button class="chip" type="button" data-f="oficio" aria-pressed="false">Sobre el oficio de escribir</button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<footer>
+<p>Todas las lecturas, con enlaces a los posts donde las recomendé:</p>
+<p><a class="btn" href="https://cajondegarabatos.substack.com/p/mis-lecturas-recomendadas-en-2026">Leer el post completo</a></p>
+<p><a class="btn alt" href="https://cajondegarabatos.substack.com/subscribe" target="_blank" rel="noopener">Suscríbete a <em>Cajón de garabatos</em></a></p>
+<p style="font-size:14px;color:#5d5f60"><a href="https://cajondegarabatos.substack.com" target="_blank" rel="noopener"><em>Cajón de garabatos</em></a> · Escritura creativa, en español e inglés.</p>
+</footer>
+</div>
+
+<script>
+const BOOKS=[{"n": 1, "t": "En la Tierra somos fugazmente grandiosos", "a": "Ocean Vuong", "g": "Novela", "s": "largo", "q": "Un joven le escribe una carta a su madre que no sabe leer relatando su experiencia como hijo de inmigrantes vietnamitas y joven homosexual en Estados Unidos.", "p": "Vuong es capaz de otorgarle belleza a los momentos más desgarradores de la vida del protagonista, incluyendo la pérdida, permitiendo al lector adentrarse en el texto y empatizar con el personaje.", "r": [["¿Para qué escribimos y para qué leemos?", "para-que-escribimos-y-leemos"], ["Escribir el duelo", "escribir-el-duelo-la-corporeidad"]], "tags": ["duelo", "amor", "poetico", "contemporaneo", "migracion", "hogar"], "bg": "#fff59c"}, {"n": 2, "t": "La tregua", "a": "Mario Benedetti", "g": "Novela", "s": "largo", "q": "Un viudo a punto de jubilarse vuelve a encontrar el amor.", "p": "Benedetti nos ofrece otra forma de ver el amor, vivido desde la pérdida.", "r": [["Viaje al centro de la historia: el amor", "viaje-al-centro-de-la-historia-el"]], "tags": ["amor", "duelo", "clasico", "ciudad"], "bg": "#c8cc03"}, {"n": 3, "t": "Orgullo y prejuicio", "a": "Jane Austen", "g": "Novela", "s": "largo", "q": "En una sociedad regida por la clase y el matrimonio, Elizabeth y el señor Darcy se enamoran.", "p": "Este clásico del género romántico obliga a sus personajes a enfrentarse a sus verdaderos valores y sentimientos aunque vayan en contra de las expectativas sociales.", "r": [["Viaje al centro de la historia: el amor", "viaje-al-centro-de-la-historia-el"]], "tags": ["amor", "clasico", "hogar"], "bg": "#de1694"}, {"n": 4, "t": "Cien años de soledad", "a": "Gabriel García Márquez", "g": "Novela", "s": "largo", "q": "La historia del pueblo de Macondo se narra a través de siete generaciones de la familia Buendía, sus fundadores.", "p": "García Márquez utiliza el clima en Macondo para poner a sus habitantes a merced de la naturaleza.", "r": [["Sensoralia: La humedad como pegamento literario", "sensoralia-la-humedad-como-pegamento"]], "tags": ["asombro", "clasico", "naturaleza", "hogar"], "bg": "#95bfb4"}, {"n": 5, "t": "Frankenstein", "a": "Mary Shelley", "g": "Novela", "s": "largo", "q": "Un joven científico desafía las leyes naturales dándole vida a una criatura sintética a la que no puede controlar.", "p": "Shelley es considerada como precursora del género de ciencia ficción y recurre a la humedad para crear ambientes góticos que atrapan y perturban.", "r": [["Sensoralia: La humedad como pegamento literario", "sensoralia-la-humedad-como-pegamento"]], "tags": ["inquietud", "clasico", "naturaleza"], "bg": "#000000"}, {"n": 6, "t": "Kafka en la orilla", "a": "Haruki Murakami", "g": "Novela", "s": "largo", "q": "La novela sigue a Kafka Tamura, un adolescente de quince años que huye de una maldición edípica, y a Satoru Nakata, un anciano con una extraña habilidad para comunicarse con los gatos.", "p": "Murakami juega con múltiples estructuras narrativas para construir una historia compleja anclada en el realismo mágico.", "r": [["El estuche: la estructura narrativa", "el-estuche-la-estructura-narrativa"]], "tags": ["inquietud", "asombro", "experimental", "contemporaneo", "viaje"], "bg": "#11161c"}, {"n": 7, "t": "Rayuela", "a": "Julio Cortázar", "g": "Novela", "s": "largo", "q": "Ambientada entre París y Buenos Aires, la novela sigue a Horacio Oliveira, su relación con la enigmática Maga y un círculo de intelectuales.", "p": "Una «contranovela» profundamente experimental, compuesta por varios narradores y dos órdenes de lectura posibles.", "r": [["El estuche: la estructura narrativa", "el-estuche-la-estructura-narrativa"]], "tags": ["amor", "experimental", "ciudad", "viaje"], "bg": "#000000"}, {"n": 8, "t": "Americanah", "a": "Chimamanda Ngozi Adichie", "g": "Novela", "s": "largo", "q": "Dos jóvenes nigerianos dejan su país en busca de un futuro mejor, lo que los obliga a confrontar su identidad fuera de su propio contexto y cómo cada uno evoluciona de formas distintas.", "p": "Desarrolla la identidad desde muchas perspectivas como la racial, la cultural y la interpersonal, dando muchas herramientas para aprender a utilizar la identidad en la escritura.", "r": [["Escribir la identidad", "escribir-la-identidad-espejos-deseos"]], "tags": ["poder", "amor", "contemporaneo", "migracion", "ciudad"], "bg": "#0162a9"}, {"n": 9, "t": "Pachinko", "a": "Min Jin Lee", "g": "Novela", "s": "largo", "q": "Una historia generacional sobre migrantes coreanos en Japón y cómo la identidad familiar y cultural se va mezclando.", "p": "Hace un recorrido generacional que nos permite ver cómo la identidad se erosiona frente al paso del tiempo y lo que hacemos para tratar de preservarla.", "r": [["Escribir la identidad", "escribir-la-identidad-espejos-deseos"]], "tags": ["poder", "duelo", "contemporaneo", "migracion", "hogar"], "bg": "#6d5e3a"}, {"n": 10, "t": "La flor púrpura", "a": "Chimamanda Ngozi Adichie", "g": "Novela", "s": "largo", "q": "Una joven de 15 años trata de encontrar su propia identidad bajo la sombra de su padre autoritario.", "p": "Las flores se utilizan a lo largo de la novela como contraste entre lo que rodea a Kambili y lo que le gustaría ser.", "r": [["Las flores en la literatura", "las-flores-en-la-literatura-como"]], "tags": ["poder", "contemporaneo", "hogar"], "bg": "#3b336f"}, {"n": 11, "t": "El retrato de Dorian Gray", "a": "Oscar Wilde", "g": "Novela", "s": "largo", "q": "Un joven narcisista es retratado por un pintor obsesionado con él, resultando en una pintura que envejece en lugar del joven.", "p": "Es una novela que, además de utilizar las flores de forma efectiva, también pertenece a la época victoriana, en la que más auge tuvo el lenguaje de las flores.", "r": [["Las flores en la literatura", "las-flores-en-la-literatura-como"]], "tags": ["inquietud", "asombro", "clasico", "ciudad"], "bg": "#341e33"}, {"n": 12, "t": "Una serie de catastróficas desdichas", "a": "Lemony Snicket", "g": "Serie", "s": "largo", "q": "Tres hermanos huérfanos se enfrentan a un sinnúmero de situaciones y tutores mientras descubren la verdad sobre la muerte de sus padres.", "p": "Un ejemplo de narrador testigo en su máxima expresión, donde el personaje narrador y el autor aparentan ser la misma persona, alguien que investiga y presenta los hechos como si no formase parte de la historia.", "r": [["El estuche: los tipos de narradores", "el-estuche-los-tipos-de-narradores"]], "tags": ["inquietud", "experimental", "viaje"], "bg": "#30373d"}, {"n": 13, "t": "El cuarto de Giovanni", "a": "James Baldwin", "g": "Novela", "s": "largo", "q": "Un expatriado estadounidense navega entre la moralidad y el deseo amoroso en el París de los 50.", "p": "James Baldwin es un maestro del diálogo, creando una multitud de personajes y personalidades que existen entre idiomas.", "r": [["El estuche: el diálogo y sus estilos", "el-estuche-el-dialogo-y-sus-estilos"]], "tags": ["amor", "clasico", "ciudad", "migracion"], "bg": "#efbd18"}, {"n": 14, "t": "Dónde estás, mundo bello", "a": "Sally Rooney", "g": "Novela", "s": "largo", "q": "Una novelista y su mejor amiga intercambian correos mientras se enfrentan al final de su juventud donde las piezas deben empezar a caer en su lugar.", "p": "Conocida por sus diálogos sin rayas ni comillas, Sally Rooney lleva las reglas de los estilos al extremo, brindándonos la libertad de atrevernos a hacer lo mismo.", "r": [["El estuche: el diálogo y sus estilos", "el-estuche-el-dialogo-y-sus-estilos"]], "tags": ["amor", "contemporaneo", "experimental", "ciudad"], "bg": "#48badc"}, {"n": 15, "t": "La casa en Mango Street", "a": "Sandra Cisneros", "g": "Novela", "s": "largo", "q": "A través de una serie de viñetas, Esperanza Cordero cuenta la historia de su niñez y los personajes con los que convive en un barrio chicano de Chicago.", "p": "Sandra Cisneros domina el lenguaje poético, creando imágenes concretas a base de metáforas inesperadas.", "r": [["La materia con la que imaginamos", "la-materia-con-la-que-imaginamos"]], "tags": ["asombro", "poetico", "hogar", "ciudad"], "bg": "#7ac3ba"}, {"n": 16, "t": "Taiwan Travelogue", "a": "Yang Shuang-zi", "g": "Novela", "s": "largo", "q": "En 1938, una escritora japonesa acepta la invitación de pasar un año en Taiwán. (Actualmente no existe traducción al español).", "p": "Yang Shuang-zi nos muestra toda una cultura a través de la comida, transmutando ingredientes típicos en escenas inolvidables.", "r": [["La materia con la que imaginamos", "la-materia-con-la-que-imaginamos"]], "tags": ["asombro", "amor", "contemporaneo", "viaje"], "bg": "#fefef2"}, {"n": 17, "t": "La parábola del sembrador", "a": "Octavia Butler", "g": "Novela", "s": "largo", "q": "La joven hija de un pastor cristiano se enfrenta a una sociedad distópica arrasada por el cambio climático amparada únicamente por una religión de su propia creación.", "p": "Butler utiliza el fuego, el clima y el abandono como herramientas para generar sequedad, dándonos muchas pistas a la hora de llevar esta sensación a nuestros escritos.", "r": [["Sensoralia: La sequedad", "sensoralia-la-sequedad"]], "tags": ["poder", "inquietud", "contemporaneo", "naturaleza", "viaje"], "bg": "#f4f2e6"}, {"n": 18, "t": "Quebrada", "a": "Mariana Travacio", "g": "Novela", "s": "largo", "q": "Una mujer decide abandonar su hogar en busca de su hijo perdido y del mar.", "p": "A través del humilde viaje de su protagonista, Quebrada nos adentra en el desierto andino hasta llegar a la humedad.", "r": [["Sensoralia: La sequedad", "sensoralia-la-sequedad"]], "tags": ["duelo", "poetico", "naturaleza", "viaje"], "bg": "#ad7622"}, {"n": 19, "t": "Las ciudades invisibles", "a": "Italo Calvino", "g": "Novela", "s": "largo", "q": "A través de una serie de viñetas, Marco Polo le describe a Kublai Kan las ciudades que ha visitado.", "p": "Calvino es un maestro del espacio emocional: usa paisajes urbanos cambiantes como espejo de los sentimientos de Marco Polo.", "r": [["Cómo pasé de saltarme las descripciones a escribir espacios con personalidad", "como-pase-de-saltarme-las-descripciones"]], "tags": ["asombro", "experimental", "poetico", "ciudad", "viaje"], "bg": "#f8f8ec"}, {"n": 20, "t": "¿Dónde vas? ¿Dónde estuviste?", "a": "Joyce Carol Oates", "g": "Cuento", "s": "corto", "q": "Una adolescente se enfrenta a la sociedad a través de un juego de apariencias donde la dualidad prima por encima de la autenticidad.", "p": "A través de Connie, Oates logra plasmar la oscuridad detrás de las máscaras que creamos para sentirnos parte de la sociedad.", "r": [["¿Para qué escribimos y para qué leemos?", "para-que-escribimos-y-leemos"]], "tags": ["inquietud", "clasico", "hogar"], "bg": "#2f5d6b"}, {"n": 21, "t": "La metamorfosis", "a": "Franz Kafka", "g": "Novela corta", "s": "corto", "q": "Al despertar, un hombre descubre que se ha transformado en insecto.", "p": "La premisa absurda permite a Kafka explorar lo ridículo de la existencia humana y de las normas que nos imponemos.", "r": [["¿Para qué escribimos y para qué leemos?", "para-que-escribimos-y-leemos"]], "tags": ["inquietud", "clasico", "experimental", "hogar"], "bg": "#f26c1a"}, {"n": 22, "t": "Soneto 130", "a": "William Shakespeare", "g": "Poema", "s": "corto", "q": "Shakespeare describe a su amada comparándola con cumplidos clichés.", "p": "Es otra cara del soneto, enfocado en cómo el amor puede ser bueno sin ser perfecto.", "r": [["Viaje al centro de la historia: el amor", "viaje-al-centro-de-la-historia-el"]], "tags": ["amor", "clasico", "poetico"], "bg": "#f6f6ee"}, {"n": 23, "t": "Bajo el bosque lácteo", "a": "Dylan Thomas", "g": "Radioteatro", "s": "corto", "q": "Una serie de personajes deambula por un pueblo costero donde es difícil distinguir lo real de lo fantástico.", "p": "Thomas utiliza la humedad para crear un espacio liminal donde todo y nada es posible.", "r": [["Sensoralia: La humedad como pegamento literario", "sensoralia-la-humedad-como-pegamento"]], "tags": ["asombro", "poetico", "experimental", "naturaleza"], "bg": "#2a2426"}, {"n": 24, "t": "Colinas como elefantes blancos", "a": "Ernest Hemingway", "g": "Cuento", "s": "corto", "q": "Una pareja tiene una conversación tensa mientras espera el tren a Madrid en una estación del valle del Ebro.", "p": "Con tan solo presentar el lugar y las acciones, Hemingway es capaz de darnos el contexto necesario sin entrar en la parcialidad de perspectivas.", "r": [["El estuche: los tipos de narradores", "el-estuche-los-tipos-de-narradores"]], "tags": ["amor", "inquietud", "clasico", "viaje"], "bg": "#ffffff"}, {"n": 25, "t": "Persépolis", "a": "Marjane Satrapi", "g": "Novela gráfica", "s": "corto", "q": "Satrapi narra su infancia y juventud en Irán tras la revolución islámica, enfrentándose a su cultura, religión y gobierno en busca de su identidad propia.", "p": "Satrapi presenta el poder desde muchos ángulos sin agobiar al lector gracias a la ironía y la personalidad de su protagonista.", "r": [["Escribir el poder", "escribir-el-poder-desinformacion"]], "tags": ["poder", "contemporaneo", "hogar", "ciudad", "migracion"], "bg": "#c7343a"}, {"n": 26, "t": "Un día de estos", "a": "Gabriel García Márquez", "g": "Cuento", "s": "corto", "q": "Un dentista de pueblo debe atender al alcalde del pueblo.", "p": "García Márquez nos presenta el poder de lo inesperado aun en situaciones que parecen no tener salida.", "r": [["Escribir el poder", "escribir-el-poder-desinformacion"]], "tags": ["poder", "clasico", "hogar"], "bg": "#9b8130"}, {"n": 27, "t": "Poesía completa", "a": "Olga Orozco", "g": "Poesía", "s": "corto", "q": "Un compendio de poemas que tratan sobre la muerte y la vida.", "p": "La poeta argentina recurre una y otra vez al viento para crear versos desoladores que logran dibujar la ausencia de un ser querido.", "r": [["Sensoralia: Lo que trae el viento", "sensoralia-lo-que-trae-el-viento"]], "tags": ["duelo", "poetico", "naturaleza"], "bg": "#24201f"}, {"n": 28, "t": "El viento rojo", "a": "Raymond Chandler", "g": "Cuento", "s": "corto", "q": "Un detective presencia un crimen que debe resolver.", "p": "El viento juega un papel activo en la narración, convirtiéndose en un catalizador de la trama.", "r": [["Sensoralia: Lo que trae el viento", "sensoralia-lo-que-trae-el-viento"]], "tags": ["inquietud", "clasico", "ciudad"], "bg": "#ab7f5c"}, {"n": 29, "t": "Sobre el duelo", "a": "Chimamanda Ngozi Adichie", "g": "Ensayo", "s": "corto", "q": "Un ensayo que Adichie escribe luego de la muerte de su padre.", "p": "Es una reflexión corta pero poderosa sobre cómo la pérdida nos afecta y lo que hacemos con el duelo.", "r": [["Escribir el duelo", "escribir-el-duelo-la-corporeidad"]], "tags": ["duelo", "contemporaneo", "hogar"], "bg": "#312a6e"}, {"n": 30, "t": "Casa tomada", "a": "Julio Cortázar", "g": "Cuento", "s": "corto", "q": "Una vieja casa familiar parece cobrar vida.", "p": "Cortázar nos presenta el andamiaje y luego lo pone en marcha, enseñándonos tanto a construir un espacio como a darle vida.", "r": [["Cómo pasé de saltarme las descripciones a escribir espacios con personalidad", "como-pase-de-saltarme-las-descripciones"]], "tags": ["inquietud", "clasico", "experimental", "hogar"], "bg": "#f6f6f2"}, {"n": 31, "t": "Mientras escribo", "a": "Stephen King", "g": "", "s": "oficio", "q": "Entre anécdotas y consejos, King nos hace un recorrido de lo que significa ser escritor y cómo mejorar en nuestro oficio.", "p": "Aunque sumamente instructivo, no llega a ser un libro técnico sino más bien una conversación con un amigo.", "r": [["Escribir la verdad", "escribir-la-verdad"]], "tags": ["inquietud", "asombro", "contemporaneo"], "bg": "#070908"}, {"n": 32, "t": "Pájaro a pájaro", "a": "Anne Lamott", "g": "", "s": "oficio", "q": "Lamott nos ofrece instrucciones para escribir pero sobre todo para vivir, dándonos permiso para ser nosotros mismos y explorar la escritura desde nuestro interior.", "p": "Se puede aprender de mil maneras, pero mejor si es con el humor distintivo de Lamott que es capaz de compartir grandes lecciones entre risa y risa.", "r": [["Escribir la verdad", "escribir-la-verdad"]], "tags": ["amor", "duelo", "contemporaneo"], "bg": "#c6decd"}, {"n": 33, "t": "La política y la lengua inglesa", "a": "George Orwell", "g": "Ensayo", "s": "oficio", "q": "Un ensayo sobre la importancia y el poder del idioma como instrumento político, capaz de ocultar o defender la verdad.", "p": "Orwell siempre ha sido un referente, pero los tiempos en los que vivimos hacen de su lectura algo fundamental que, sin duda alguna, resonará contigo.", "r": [["Escribir la verdad", "escribir-la-verdad"]], "tags": ["poder", "clasico"], "bg": "#e42e3b"}];
+const SEC={largo:'Lectura larga',corto:'Lectura corta',oficio:'Oficio'};
+const BASE='https://cajondegarabatos.substack.com/p/';
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function cardHTML(b){
+  const recs=b.r.map(r=>'<a href="'+BASE+r[1]+'" target="_blank" rel="noopener">'+esc(r[0])+'</a>').join(' y ');
+  return '<div class="inner"><div class="face front"><div class="art" style="background:'+b.bg+'">'+
+    '<span class="badge">N.º '+String(b.n).padStart(2,'0')+' / 33</span><span class="kind">'+SEC[b.s]+'</span>'+
+    '<img src="img/m'+String(b.n).padStart(2,'0')+'.png" alt=""></div>'+
+    '<div class="plate"><p class="t">'+esc(b.t)+'</p><p class="a">'+esc(b.a)+'</p>'+(b.g?'<p class="g">'+esc(b.g)+'</p>':'')+'</div></div>'+
+    '<div class="face back" aria-hidden="true"><div class="paper"><p class="bt">'+esc(b.t)+'</p>'+
+    '<p class="lab q">De qué va</p><p class="tx">'+esc(b.q)+'</p>'+
+    '<p class="lab p">Por qué te gustaría</p><p class="tx">'+esc(b.p)+'</p>'+
+    '<p class="rec"><span class="lab r">Recomendado en</span><br>'+recs+'</p></div></div></div>';
+}
+function makeCard(b){
+  const el=document.createElement('div');
+  el.className='card';el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-pressed','false');
+  el.setAttribute('aria-label',b.t+', de '+b.a+'. Pulsa para ver el reverso.');
+  el.dataset.s=b.s;el.innerHTML=cardHTML(b);
+  const flip=()=>{const on=el.getAttribute('aria-pressed')!=='true';el.setAttribute('aria-pressed',on);
+    el.querySelector('.back').setAttribute('aria-hidden',!on);el.querySelector('.front').setAttribute('aria-hidden',on);};
+  el.addEventListener('click',e=>{if(e.target.closest('a'))return;flip();});
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){if(e.target.closest('a'))return;e.preventDefault();flip();}});
+  return el;
+}
+const grid=document.getElementById('grid');
+const cartas=document.getElementById('cartas');
+document.querySelectorAll('.showall').forEach(b=>b.addEventListener('click',()=>{cartas.hidden=false;document.querySelectorAll('.showall').forEach(x=>x.setAttribute('aria-expanded','true'));cartas.scrollIntoView({behavior:'smooth'});}));
+BOOKS.forEach(b=>grid.appendChild(makeCard(b)));
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===ch));
+  const f=ch.dataset.f;grid.querySelectorAll('.card').forEach(c=>c.hidden=!(f==='all'||c.dataset.s===f));
+}));
+
+/* quiz */
+const Q=[
+ {t:'¿Cuánto tiempo tienes para leer?',w:4,o:[['Un buen rato','largo'],['Tengo prisa','corto']]},
+ {t:'¿Qué <em>vibes</em> buscas?',w:3,o:[['Sentir mariposas','amor'],['Escalofríos','inquietud'],['Rabia contra el sistema','poder'],['Consuelo','duelo'],['Asombro','asombro']]},
+ {t:'¿Qué tipo de historias te gustan?',w:2,o:[['Clásicas','clasico'],['Irreverentes','experimental'],['Actuales','contemporaneo'],['Líricas','poetico']]},
+ {t:'¿A dónde te llevarías el libro?',w:1,o:[['A un café','ciudad'],['Al campo o a la playa','naturaleza'],['Al sofá, con manta y chocolate caliente','hogar'],['De viaje','viaje']]}
+];
+const quiz=document.getElementById('quiz');
+let step=0,ans=[],ranking=[],pick=0;
+function progress(){return '<div class="progress" aria-hidden="true">'+Q.map((_,i)=>'<span class="'+(i<=step?'on':'')+'"></span>').join('')+'</div>'}
+function renderQ(){
+  const q=Q[step];
+  quiz.innerHTML=progress()+'<p class="qnum">Pregunta '+(step+1)+' de '+Q.length+'</p><p class="qtext">'+q.t+'</p><div class="opts">'+
+    q.o.map((o,i)=>'<button class="opt" type="button" data-i="'+i+'">'+o[0]+'</button>').join('')+'</div>';
+  quiz.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{ans[step]=Q[step].o[+b.dataset.i][1];step++;step<Q.length?renderQ():score();}));
+  if(step>0)quiz.querySelector('.opt').focus();
+}
+function score(){
+  ranking=BOOKS.map(b=>{let s=0;
+    const len=b.s==='oficio'?(b.n===33?'corto':'largo'):b.s;
+    if(len===ans[0])s+=Q[0].w*2;
+    for(let i=1;i<Q.length;i++){const t=ans[i];if(b.tags.includes(t)||(t==='viaje'&&b.tags.includes('migracion')))s+=Q[i].w;}
+    return {b,s:s+Math.random()*0.5};}).sort((x,y)=>y.s-x.s);
+  pick=0;renderResult();
+}
+function renderResult(){
+  const b=ranking[pick].b;
+  quiz.innerHTML='<div class="result"><div id="rcard"></div><div><p class="qnum">'+(pick===0?'Tu lectura recomendada':'Otra opción para ti')+'</p>'+
+   '<h3>'+esc(b.t)+'</h3><p><em>'+esc(b.a)+'</em>'+(b.g?' · '+esc(b.g):'')+'</p><p>'+esc(b.p)+'</p>'+
+   '<div class="btns"><button class="btn" type="button" id="next">Dame otra</button><button class="btn alt" type="button" id="again">Repetir el test</button></div></div></div>';
+  const c=makeCard(b);quiz.querySelector('#rcard').appendChild(c);
+  setTimeout(()=>{c.click();},900);
+  quiz.querySelector('#next').addEventListener('click',()=>{pick=(pick+1)%Math.min(5,ranking.length);renderResult();});
+  quiz.querySelector('#again').addEventListener('click',()=>{step=0;ans=[];renderQ();});
+}
+renderQ();
+</script>
+</body>
+</html>

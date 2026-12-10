@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reads I Recommended in 2026 · Cajón de garabatos</title>
+<meta name="claude:search" content="Interactive reading list of 32 book recommendations from 2026, shown as trading cards that flip to reveal what each book is about and why you would like it. Includes a four-question quiz that suggests a book, and filters for long reads, short reads and writing craft. English edition of a bilingual literary newsletter companion page.">
+<meta name="description" content="The 32 reads I recommended in 2026, from Hopscotch to Persepolis and Pride and Prejudice, as cards to flip and a quiz to pick your next read.">
+<link rel="canonical" href="https://cajondegarabatos.com/reads-2026/">
+<link rel="alternate" hreflang="es" href="https://cajondegarabatos.com/lecturas-2026/">
+<link rel="alternate" hreflang="en" href="https://cajondegarabatos.com/reads-2026/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Cajón de garabatos">
+<meta property="og:title" content="Reads I Recommended in 2026 · Cajón de garabatos">
+<meta property="og:description" content="The 32 reads I recommended in 2026, from Hopscotch to Persepolis and Pride and Prejudice, as cards to flip and a quiz to pick your next read.">
+<meta property="og:url" content="https://cajondegarabatos.com/reads-2026/">
+<meta property="og:image" content="https://cajondegarabatos.com/reads-2026/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- GA4: paste the same Google tag snippet used on the rest of the site here -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#39579C;--ink:#272828;--paper:#F4F4F4;--green:#4C886B;--coral:#CB564D;--grey:#828891;--lblue:#6082D2;--dgreen:#41745A;--dcoral:#9F413A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Merriweather,Georgia,serif;line-height:1.5}
+a{color:var(--blue)}a:hover{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{padding:32px 0 8px}
+header img{width:180px;height:auto;display:block}
+.kicker{margin:24px 0 8px;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:700}
+h1{margin:0;font-size:clamp(34px,5vw,56px);line-height:1.05;font-weight:900}
+.lede{max-width:640px;font-size:18px;margin:18px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:inherit;font-size:16px;font-weight:700;border-radius:999px;padding:13px 24px;cursor:pointer;border:2px solid var(--ink);background:var(--ink);color:var(--paper);text-decoration:none;display:inline-block}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:focus-visible,.opt:focus-visible,.chip:focus-visible,.card:focus-visible{outline:3px solid var(--lblue);outline-offset:3px}
+section{padding:40px 0}
+h2{margin:0 0 8px;font-size:32px;font-weight:900}
+.sub{margin:0 0 24px;color:#4a4b4b}
+/* quiz */
+.quiz{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:32px;display:grid;gap:20px}
+.progress{display:flex;gap:6px}
+.progress span{height:6px;flex:1;border-radius:6px;background:#dcdedf}
+.progress span.on{background:var(--blue)}
+.qnum{margin:0;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey);font-weight:700}
+.qtext{margin:0;font-size:26px;font-weight:700;line-height:1.3}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.opt{font:inherit;font-size:16px;text-align:left;padding:16px 18px;border-radius:16px;border:2px solid #cfd2d4;background:var(--paper);color:var(--ink);cursor:pointer;min-height:56px}
+.opt:hover{border-color:var(--blue);background:#E9ECF5}
+.result{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:32px;align-items:center}
+.result .card{height:440px}
+.result h3{margin:0 0 10px;font-size:28px;font-weight:900;line-height:1.2}
+.result p{margin:0 0 18px}
+@media (max-width:700px){.result{grid-template-columns:1fr}.quiz{padding:22px}}
+/* filters + grid */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.chip{font:inherit;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+.card{position:relative;height:430px;perspective:1400px;border:0;padding:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
+.inner{position:absolute;inset:0;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.card[aria-pressed="true"] .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;background:var(--ink);padding:8px;box-shadow:0 12px 28px rgba(39,40,40,.18)}
+.back{transform:rotateY(180deg)}
+.front .art{height:62%;border-radius:14px 14px 4px 4px;display:flex;align-items:center;justify-content:center;position:relative}
+.front .art img{width:52%;height:auto}
+.badge{position:absolute;top:10px;left:10px;background:var(--paper);color:var(--ink);font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px}
+.kind{position:absolute;top:10px;right:10px;background:var(--ink);color:var(--paper);font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;border-radius:999px;padding:5px 10px}
+.plate{height:38%;margin-top:6px;border-radius:4px 4px 14px 14px;background:var(--paper);padding:14px 16px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.plate .t{margin:0;font-size:19px;font-weight:900;line-height:1.2}
+.plate .a{margin:0;font-size:15px;font-style:italic}
+.plate .g{margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#5d5f60}
+.back .paper{height:100%;border-radius:14px;background:var(--paper);padding:18px 18px 16px;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.back .bt{margin:0;font-size:15px;font-weight:900;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.lab{margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.lab.q{color:var(--blue)}.lab.p{color:var(--dgreen)}.lab.r{color:var(--dcoral)}
+.back .tx{margin:0;font-size:13.5px;line-height:1.5}
+.back .rec{margin-top:auto;font-size:12.5px;font-style:italic}
+.hint{margin:0 0 8px;font-size:14px;color:#5d5f60;font-style:italic}
+footer{padding:48px 0 64px;border-top:2px solid #dcdedf;margin-top:24px}
+footer p{margin:0 0 12px}
+@media (prefers-reduced-motion:reduce){.inner{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img src="img/logo.png" alt="Cajón de garabatos">
+<p style="margin:0 0 4px;font-size:14px"><a href="../lecturas-2026/" hreflang="es" lang="es">Leer en español</a></p>
+<h1 style="margin-top:24px">Reads I Recommended in 2026</h1>
+<p class="lede">Novels, short stories, poems and essays I recommended this year in <a href="https://cajondegarabatos.substack.com" target="_blank" rel="noopener"><em>Cajón de garabatos</em></a>. Click a card to flip it, or take the quiz to find your next read.</p>
+<div class="btns">
+<a class="btn" href="#test">Take the quiz</a>
+<button class="btn alt showall" type="button" aria-controls="cartas" aria-expanded="false">See all</button>
+</div>
+</header>
+
+<section id="test" aria-labelledby="test-h">
+<h2 id="test-h">Let’s find your next read</h2>
+<p class="sub">Answer these four questions to get your recommendation.</p>
+<div class="quiz" id="quiz" aria-live="polite"></div>
+<p style="margin:20px 0 0"><button class="btn alt showall" type="button" aria-controls="cartas" aria-expanded="false">See all the cards</button></p>
+</section>
+
+<section id="cartas" aria-labelledby="cartas-h" hidden>
+<h2 id="cartas-h">All 32 cards</h2>
+<p class="hint">Click a card to see the back.</p>
+<div class="chips" role="group" aria-label="Filter reads">
+<button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+<button class="chip" type="button" data-f="largo" aria-pressed="false">Long reads</button>
+<button class="chip" type="button" data-f="corto" aria-pressed="false">Quick reads</button>
+<button class="chip" type="button" data-f="oficio" aria-pressed="false">On craft</button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<footer>
+<p>Every read, with links to the posts where I recommended them:</p>
+<p><a class="btn" href="https://cajondegarabatos.substack.com/p/reads-i-recommended-in-2026">Read the full post</a></p>
+<p><a class="btn alt" href="https://cajondegarabatos.substack.com/subscribe" target="_blank" rel="noopener">Subscribe to <em>Cajón de garabatos</em></a></p>
+<p style="font-size:14px;color:#5d5f60"><a href="https://cajondegarabatos.substack.com" target="_blank" rel="noopener"><em>Cajón de garabatos</em></a> · Creative writing, in English and Spanish.</p>
+</footer>
+</div>
+
+<script>
+const BOOKS=[{"n": 1, "t": "On Earth We're Briefly Gorgeous", "a": "Ocean Vuong", "g": "Novel", "s": "largo", "q": "A young man writes a letter to his mother, who can't read, recounting his life as the queer son of Vietnamese immigrants in the United States.", "p": "Vuong brings beauty to the most heartbreaking moments of the protagonist's life, loss included, allowing the reader to inhabit the story and empathize with him.", "r": [["Why do we write, and why do we read?", "why-do-we-write-and-why-do-we-read"], ["Writing Grief", "writing-grief-how-loss-is-embodied"]], "tags": ["duelo", "amor", "poetico", "contemporaneo", "migracion", "hogar"], "bg": "#fff59c", "img": 1}, {"n": 2, "t": "The Truce", "a": "Mario Benedetti", "g": "Novel", "s": "largo", "q": "A widower on the verge of retirement finds love again.", "p": "Benedetti offers another way of looking at love: one lived through loss.", "r": [["Journey to the center of the story: The love theme", "writing-love-theme-literature"]], "tags": ["amor", "duelo", "clasico", "ciudad"], "bg": "#c8cc03", "img": 2}, {"n": 3, "t": "Pride and Prejudice", "a": "Jane Austen", "g": "Novel", "s": "largo", "q": "In a society ruled by class and marriage, Elizabeth and Mr. Darcy fall in love.", "p": "This romantic classic forces its characters to face their true values and feelings, even when they go against social expectations.", "r": [["Journey to the center of the story: The love theme", "writing-love-theme-literature"]], "tags": ["amor", "clasico", "hogar"], "bg": "#de1694", "img": 3}, {"n": 4, "t": "One Hundred Years of Solitude", "a": "Gabriel García Márquez", "g": "Novel", "s": "largo", "q": "The story of Macondo, told through seven generations of the Buendía family, its founders.", "p": "García Márquez uses Macondo's climate to place its inhabitants at the mercy of nature.", "r": [["Sensoralia: Dampness as Literary Glue", "sensoralia-dampness-as-literary-glue"]], "tags": ["asombro", "clasico", "naturaleza", "hogar"], "bg": "#95bfb4", "img": 4}, {"n": 5, "t": "Frankenstein", "a": "Mary Shelley", "g": "Novel", "s": "largo", "q": "A young scientist defies the laws of nature by bringing a synthetic creature to life, then loses control of it.", "p": "Shelley, considered a pioneer of science fiction, turns dampness into a Gothic force that entraps and unsettles you.", "r": [["Sensoralia: Dampness as Literary Glue", "sensoralia-dampness-as-literary-glue"]], "tags": ["inquietud", "clasico", "naturaleza"], "bg": "#000000", "img": 5}, {"n": 6, "t": "Kafka on the Shore", "a": "Haruki Murakami", "g": "Novel", "s": "largo", "q": "The novel follows 15-year-old Kafka Tamura, who is running away from an Oedipal curse, and Satoru Nakata, an old man with an uncanny ability to talk to cats.", "p": "Murakami plays with multiple plot structures to deliver a complex story rooted in magic realism.", "r": [["The Pencil Case: The Shape of Stories", "the-pencil-case-the-shape-of-stories"]], "tags": ["inquietud", "asombro", "experimental", "contemporaneo", "viaje"], "bg": "#11161c", "img": 6}, {"n": 7, "t": "Hopscotch", "a": "Julio Cortázar", "g": "Novel", "s": "largo", "q": "Set between Paris and Buenos Aires, the novel follows Horacio Oliveira, his relationship with the enigmatic La Maga, and a circle of intellectuals.", "p": "A wildly experimental “counter-novel” with several narrators and two possible reading orders.", "r": [["The Pencil Case: The Shape of Stories", "the-pencil-case-the-shape-of-stories"]], "tags": ["amor", "experimental", "ciudad", "viaje"], "bg": "#000000", "img": 7}, {"n": 8, "t": "Americanah", "a": "Chimamanda Ngozi Adichie", "g": "Novel", "s": "largo", "q": "Two young Nigerians leave their country in search of a better future, which forces them to confront their identity outside their own context and to reckon with how differently each of them evolves.", "p": "Adichie explores identity from multiple angles—racial, cultural and interpersonal—offering rich material for thinking about how to use identity in your own writing.", "r": [["Writing Identity", "writing-identity-mirrors-desires"]], "tags": ["poder", "amor", "contemporaneo", "migracion", "ciudad"], "bg": "#0162a9", "img": 8}, {"n": 9, "t": "Pachinko", "a": "Min Jin Lee", "g": "Novel", "s": "largo", "q": "A multigenerational story about Korean immigrants in Japan and how family and cultural identity shift and blend over time.", "p": "Its generational sweep shows how identity erodes in the face of time, and the lengths we'll go to in order to preserve it.", "r": [["Writing Identity", "writing-identity-mirrors-desires"]], "tags": ["poder", "duelo", "contemporaneo", "migracion", "hogar"], "bg": "#6d5e3a", "img": 9}, {"n": 10, "t": "Purple Hibiscus", "a": "Chimamanda Ngozi Adichie", "g": "Novel", "s": "largo", "q": "A fifteen-year-old girl tries to find her own identity in the shadow of her authoritarian father.", "p": "Flowers are used throughout the novel to contrast what surrounds Kambili with what she longs to become.", "r": [["Flowers in literature", "flowers-in-literature-how-to-use"]], "tags": ["poder", "contemporaneo", "hogar"], "bg": "#3b336f", "img": 10}, {"n": 11, "t": "The Picture of Dorian Gray", "a": "Oscar Wilde", "g": "Novel", "s": "largo", "q": "A young narcissist is painted by an artist obsessed with him, resulting in a portrait that ages in his place.", "p": "Beyond its effective use of flowers, the novel belongs to the Victorian era, when the language of flowers was at its height.", "r": [["Flowers in literature", "flowers-in-literature-how-to-use"]], "tags": ["inquietud", "asombro", "clasico", "ciudad"], "bg": "#341e33", "img": 11}, {"n": 12, "t": "A Series of Unfortunate Events", "a": "Lemony Snicket", "g": "Series", "s": "largo", "q": "Three orphaned siblings navigate countless misfortunes and guardians as they uncover the truth about their parents' death.", "p": "The witness narrator at its finest: narrator and author appear to be the same person, someone who investigates and presents the facts as if he weren't part of the story.", "r": [["The Pencil Case: Types of Narrators", "the-pencil-case-types-of-narrators"]], "tags": ["inquietud", "experimental", "viaje"], "bg": "#30373d", "img": 12}, {"n": 13, "t": "Giovanni's Room", "a": "James Baldwin", "g": "Novel", "s": "largo", "q": "An American expatriate navigates between morality and desire in 1950s Paris.", "p": "Baldwin is a master of dialogue, creating a multitude of characters and personalities that exist across languages.", "r": [["The Pencil Case: Dialogue and its Forms of Speech", "the-pencil-case-dialogue-and-its"]], "tags": ["amor", "clasico", "ciudad", "migracion"], "bg": "#efbd18", "img": 13}, {"n": 14, "t": "Beautiful World, Where Are You", "a": "Sally Rooney", "g": "Novel", "s": "largo", "q": "A novelist and her best friend exchange emails as they face the end of their youth, when the pieces are supposed to start falling into place.", "p": "Known for doing away with quotation marks altogether, Rooney pushes the rules of dialogue to the extreme, giving us permission to do the same.", "r": [["The Pencil Case: Dialogue and its Forms of Speech", "the-pencil-case-dialogue-and-its"]], "tags": ["amor", "contemporaneo", "experimental", "ciudad"], "bg": "#48badc", "img": 14}, {"n": 15, "t": "The House on Mango Street", "a": "Sandra Cisneros", "g": "Novel", "s": "largo", "q": "Through a series of vignettes, Esperanza Cordero recounts her childhood and the people she grows up around in a Chicano neighborhood in Chicago.", "p": "Cisneros has an incredible command of poetic prose, creating concrete images out of unexpected metaphors.", "r": [["The matter of imagination", "the-matter-of-imagination"]], "tags": ["asombro", "poetico", "hogar", "ciudad"], "bg": "#7ac3ba", "img": 15}, {"n": 16, "t": "Taiwan Travelogue", "a": "Yang Shuang-zi", "g": "Novel", "s": "largo", "q": "In 1938, a Japanese writer accepts an invitation to spend a year in Taiwan.", "p": "Yang renders an entire culture through food, transmuting ordinary ingredients into unforgettable scenes.", "r": [["The matter of imagination", "the-matter-of-imagination"]], "tags": ["asombro", "amor", "contemporaneo", "viaje"], "bg": "#fefef2", "img": 16}, {"n": 17, "t": "Parable of the Sower", "a": "Octavia Butler", "g": "Novel", "s": "largo", "q": "The teenage daughter of a Christian pastor faces a dystopian society ravaged by climate change, with only a religion of her own invention to hold on to.", "p": "Butler uses fire, climate and abandonment as tools to produce dryness, giving us plenty of clues for bringing the sensation into our own writing.", "r": [["Sensoralia: Dryness", "sensoralia-dryness"]], "tags": ["poder", "inquietud", "contemporaneo", "naturaleza", "viaje"], "bg": "#f4f2e6", "img": 17}, {"n": 18, "t": "All That Dies in April", "a": "Mariana Travacio", "g": "Novel", "s": "largo", "q": "A woman decides to leave her home in search of her lost son and the sea.", "p": "Through its protagonist's humble journey, the book leads us across the Andean desert, out of the dust and toward the damp.", "r": [["Sensoralia: Dryness", "sensoralia-dryness"]], "tags": ["duelo", "poetico", "naturaleza", "viaje"], "bg": "#ad7622", "note": ["Originally published in Spanish as Quebrada.", null], "img": 18}, {"n": 19, "t": "Invisible Cities", "a": "Italo Calvino", "g": "Novel", "s": "largo", "q": "Through a series of vignettes, Marco Polo describes to Kublai Khan the cities he has visited.", "p": "Calvino is a master of emotional settings, using shifting cityscapes to mirror Marco Polo's feelings.", "r": [["How I Went from Skipping Descriptions to Writing Settings with Personality", "how-i-went-from-skipping-descriptions"]], "tags": ["asombro", "experimental", "poetico", "ciudad", "viaje"], "bg": "#f8f8ec", "img": 19}, {"n": 20, "t": "Where Are You Going, Where Have You Been?", "a": "Joyce Carol Oates", "g": "Short story", "s": "corto", "q": "A teenage girl navigates society through a game of appearances, where duality wins out over authenticity.", "p": "Through Connie, Oates captures the darkness behind the masks we create to belong.", "r": [["Why do we write, and why do we read?", "why-do-we-write-and-why-do-we-read"]], "tags": ["inquietud", "clasico", "hogar"], "bg": "#2f5d6b", "img": 20}, {"n": 21, "t": "The Metamorphosis", "a": "Franz Kafka", "g": "Novella", "s": "corto", "q": "Upon waking, a man discovers he has transformed into an insect.", "p": "The absurd premise allows Kafka to explore the ridiculousness of human existence and the suffocating norms we impose on ourselves.", "r": [["Why do we write, and why do we read?", "why-do-we-write-and-why-do-we-read"]], "tags": ["inquietud", "clasico", "experimental", "hogar"], "bg": "#f26c1a", "img": 21}, {"n": 22, "t": "Sonnet 130", "a": "William Shakespeare", "g": "Poem", "s": "corto", "q": "Shakespeare describes his beloved by comparing her to cliché compliments.", "p": "It's a subversion of the classic sonnet—one that shows how love can be good without being perfect.", "r": [["Journey to the center of the story: The love theme", "writing-love-theme-literature"]], "tags": ["amor", "clasico", "poetico"], "bg": "#f6f6ee", "img": 22}, {"n": 23, "t": "Under Milk Wood", "a": "Dylan Thomas", "g": "Radio play", "s": "corto", "q": "A cast of characters wanders through a coastal town where the line between reality and fantasy is blurred.", "p": "Thomas uses dampness to create a liminal space where anything and nothing feels possible.", "r": [["Sensoralia: Dampness as Literary Glue", "sensoralia-dampness-as-literary-glue"]], "tags": ["asombro", "poetico", "experimental", "naturaleza"], "bg": "#2a2426", "img": 23}, {"n": 24, "t": "Hills Like White Elephants", "a": "Ernest Hemingway", "g": "Short story", "s": "corto", "q": "A couple has a tense conversation while waiting for the train to Madrid at a station in the Ebro valley.", "p": "By simply presenting the setting and the actions, Hemingway gives us all the context we need without taking sides.", "r": [["The Pencil Case: Types of Narrators", "the-pencil-case-types-of-narrators"]], "tags": ["amor", "inquietud", "clasico", "viaje"], "bg": "#ffffff", "img": 24}, {"n": 25, "t": "Persepolis", "a": "Marjane Satrapi", "g": "Graphic novel", "s": "corto", "q": "Satrapi recounts her childhood and youth in Iran after the Islamic Revolution, confronting her culture, religion and government in search of her own identity.", "p": "Satrapi shows power from every angle without ever weighing the reader down, thanks to her protagonist's irony and sheer personality.", "r": [["Writing power", "writing-power-misinformation-fear"]], "tags": ["poder", "contemporaneo", "hogar", "ciudad", "migracion"], "bg": "#c7343a", "img": 25}, {"n": 26, "t": "One of These Days", "a": "Gabriel García Márquez", "g": "Short story", "s": "corto", "q": "A village dentist has to treat the mayor.", "p": "García Márquez shows us the power of the unexpected, even in situations that seem to leave no way out.", "r": [["Writing power", "writing-power-misinformation-fear"]], "tags": ["poder", "clasico", "hogar"], "bg": "#9b8130", "img": 26}, {"n": 27, "t": "Red Wind", "a": "Raymond Chandler", "g": "Short story", "s": "corto", "q": "A detective witnesses a crime he has to solve.", "p": "Wind plays an active role in the story, becoming a catalyst for the whole plot.", "r": [["Sensoralia: What the Wind Carries", "sensoralia-what-the-wind-carries"]], "tags": ["inquietud", "clasico", "ciudad"], "bg": "#ab7f5c", "img": 28}, {"n": 28, "t": "Notes on Grief", "a": "Chimamanda Ngozi Adichie", "g": "Essay", "s": "corto", "q": "An essay Adichie wrote after the death of her father.", "p": "A short but powerful reflection on how loss affects us and what we do with grief.", "r": [["Writing Grief", "writing-grief-how-loss-is-embodied"]], "tags": ["duelo", "contemporaneo", "hogar"], "bg": "#312a6e", "img": 29}, {"n": 29, "t": "House Taken Over", "a": "Julio Cortázar", "g": "Short story", "s": "corto", "q": "An old family home seems to come alive.", "p": "Cortázar shows us the scaffolding and then sets it in motion, teaching us both how to build a setting and how to make it come alive.", "r": [["How I Went from Skipping Descriptions to Writing Settings with Personality", "how-i-went-from-skipping-descriptions"]], "tags": ["inquietud", "clasico", "experimental", "hogar"], "bg": "#f6f6f2", "img": 30}, {"n": 30, "t": "On Writing", "a": "Stephen King", "g": "", "s": "oficio", "q": "Part memoir, part craft manual, King takes us through what it means to be a writer and how to get better at it.", "p": "For all its instruction, it never feels like a textbook—more like a conversation with a friend.", "r": [["Writing the truth", "writing-the-truth"]], "tags": ["inquietud", "asombro", "contemporaneo"], "bg": "#070908", "img": 31}, {"n": 31, "t": "Bird by Bird", "a": "Anne Lamott", "g": "", "s": "oficio", "q": "Lamott offers guidance on writing and, above all, on living, giving us permission to be ourselves and to write from the inside out.", "p": "There are a thousand ways to learn, but few are as enjoyable as Lamott's distinctive humor, which slips big lessons in between laughs.", "r": [["Writing the truth", "writing-the-truth"]], "tags": ["amor", "duelo", "contemporaneo"], "bg": "#c6decd", "img": 32}, {"n": 32, "t": "Politics and the English Language", "a": "George Orwell", "g": "Essay", "s": "oficio", "q": "An essay on the importance and power of language as a political tool to hide or defend the truth.", "p": "Orwell has always been essential, but the times we're living in make this piece feel urgent.", "r": [["Writing the truth", "writing-the-truth"]], "tags": ["poder", "clasico"], "bg": "#e42e3b", "img": 33}];
+const SEC={largo:'Long read',corto:'Quick read',oficio:'On craft'};
+const BASE='https://cajondegarabatos.substack.com/p/';
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function cardHTML(b){
+  const note=b.note?'<p class="tx" style="font-style:italic">'+(b.note[1]?'<a href="'+b.note[1]+'" target="_blank" rel="noopener">'+esc(b.note[0])+'</a>':esc(b.note[0]))+'</p>':'';
+  const recs=b.r.map(r=>'<a href="'+BASE+r[1]+'" target="_blank" rel="noopener">'+esc(r[0])+'</a>').join(' and ');
+  return '<div class="inner"><div class="face front"><div class="art" style="background:'+b.bg+'">'+
+    '<span class="badge">No. '+String(b.n).padStart(2,'0')+' / '+BOOKS.length+'</span><span class="kind">'+SEC[b.s]+'</span>'+
+    '<img src="img/m'+String(b.img||b.n).padStart(2,'0')+'.png" alt=""></div>'+
+    '<div class="plate"><p class="t">'+esc(b.t)+'</p><p class="a">'+esc(b.a)+'</p>'+(b.g?'<p class="g">'+esc(b.g)+'</p>':'')+'</div></div>'+
+    '<div class="face back" aria-hidden="true"><div class="paper"><p class="bt">'+esc(b.t)+'</p>'+
+    '<p class="lab q">What it’s about</p><p class="tx">'+esc(b.q)+'</p>'+
+    '<p class="lab p">Why you’d like it</p><p class="tx">'+esc(b.p)+'</p>'+
+    note+'<p class="rec"><span class="lab r">Recommended in</span><br>'+recs+'</p></div></div></div>';
+}
+function makeCard(b){
+  const el=document.createElement('div');
+  el.className='card';el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-pressed','false');
+  el.setAttribute('aria-label',b.t+', by '+b.a+'. Press to see the back.');
+  el.dataset.s=b.s;el.innerHTML=cardHTML(b);
+  const flip=()=>{const on=el.getAttribute('aria-pressed')!=='true';el.setAttribute('aria-pressed',on);
+    el.querySelector('.back').setAttribute('aria-hidden',!on);el.querySelector('.front').setAttribute('aria-hidden',on);};
+  el.addEventListener('click',e=>{if(e.target.closest('a'))return;flip();});
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){if(e.target.closest('a'))return;e.preventDefault();flip();}});
+  return el;
+}
+const grid=document.getElementById('grid');
+const cartas=document.getElementById('cartas');
+document.querySelectorAll('.showall').forEach(b=>b.addEventListener('click',()=>{cartas.hidden=false;document.querySelectorAll('.showall').forEach(x=>x.setAttribute('aria-expanded','true'));cartas.scrollIntoView({behavior:'smooth'});}));
+BOOKS.forEach(b=>grid.appendChild(makeCard(b)));
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===ch));
+  const f=ch.dataset.f;grid.querySelectorAll('.card').forEach(c=>c.hidden=!(f==='all'||c.dataset.s===f));
+}));
+
+/* quiz */
+const Q=[
+ {t:'How much time do you have to read?',w:4,o:[['Hours on end','largo'],['My commute home','corto']]},
+ {t:'What kind of vibes are you after?',w:3,o:[['Butterflies in my stomach','amor'],['Literal chills','inquietud'],['Rage against the system','poder'],['Comfort','duelo'],['Wonder','asombro']]},
+ {t:'What kind of stories do you like?',w:2,o:[['Classic','clasico'],['Irreverent','experimental'],['Contemporary','contemporaneo'],['Lyrical','poetico']]},
+ {t:'Where would you take the book?',w:1,o:[['Coffee shop','ciudad'],['Countryside or beach','naturaleza'],['Sofa (blanket and hot chocolate included)','hogar'],['On a trip','viaje']]}
+];
+const quiz=document.getElementById('quiz');
+let step=0,ans=[],ranking=[],pick=0;
+function progress(){return '<div class="progress" aria-hidden="true">'+Q.map((_,i)=>'<span class="'+(i<=step?'on':'')+'"></span>').join('')+'</div>'}
+function renderQ(){
+  const q=Q[step];
+  quiz.innerHTML=progress()+'<p class="qnum">Question '+(step+1)+' of '+Q.length+'</p><p class="qtext">'+q.t+'</p><div class="opts">'+
+    q.o.map((o,i)=>'<button class="opt" type="button" data-i="'+i+'">'+o[0]+'</button>').join('')+'</div>';
+  quiz.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{ans[step]=Q[step].o[+b.dataset.i][1];step++;step<Q.length?renderQ():score();}));
+  if(step>0)quiz.querySelector('.opt').focus();
+}
+function score(){
+  ranking=BOOKS.map(b=>{let s=0;
+    const len=b.s==='oficio'?(b.n===BOOKS.length?'corto':'largo'):b.s;
+    if(len===ans[0])s+=Q[0].w*2;
+    for(let i=1;i<Q.length;i++){const t=ans[i];if(b.tags.includes(t)||(t==='viaje'&&b.tags.includes('migracion')))s+=Q[i].w;}
+    return {b,s:s+Math.random()*0.5};}).sort((x,y)=>y.s-x.s);
+  pick=0;renderResult();
+}
+function renderResult(){
+  const b=ranking[pick].b;
+  quiz.innerHTML='<div class="result"><div id="rcard"></div><div><p class="qnum">'+(pick===0?'Your recommended read':'Another option for you')+'</p>'+
+   '<h3>'+esc(b.t)+'</h3><p><em>'+esc(b.a)+'</em>'+(b.g?' · '+esc(b.g):'')+'</p><p>'+esc(b.p)+'</p>'+
+   '<div class="btns"><button class="btn" type="button" id="next">Give me another</button><button class="btn alt" type="button" id="again">Retake the quiz</button></div></div></div>';
+  const c=makeCard(b);quiz.querySelector('#rcard').appendChild(c);
+  setTimeout(()=>{c.click();},900);
+  quiz.querySelector('#next').addEventListener('click',()=>{pick=(pick+1)%Math.min(5,ranking.length);renderResult();});
+  quiz.querySelector('#again').addEventListener('click',()=>{step=0;ans=[];renderQ();});
+}
+renderQ();
+</script>
+</body>
+</html>

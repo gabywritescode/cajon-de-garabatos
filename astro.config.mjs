@@ -28,7 +28,12 @@ export default defineConfig({
     routing: { prefixDefaultLocale: false },
   },
 
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      // Stand-alone pages in public/ that Astro doesn't build itself.
+      customPages: [`${SITE_URL}/lecturas-2026/`, `${SITE_URL}/reads-2026/`],
+    }),
+  ],
 
   prefetch: true,
 
