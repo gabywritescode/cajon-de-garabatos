@@ -8,6 +8,10 @@ export const SITE = {
   // Paste the Tally or Google Forms embed URL here to show the class-interest
   // form on the Talleres page, e.g. 'https://tally.so/embed/abc123?hideTitle=1'.
   interestFormUrl: null as string | null,
+  // Cloudflare Web Analytics site token (cookie-free visitor counts, no
+  // consent banner needed). Shown in the snippet Cloudflare gives you.
+  // The two reading-list pages in public/ carry their own copy of the snippet.
+  analyticsToken: '6aaa232423664834a0a5840897ebfbdf' as string | null,
 } as const;
 
 /** True on the GitHub Pages preview (served under a sub-path), false on cajondegarabatos.com. */
