@@ -51,6 +51,11 @@
 }
 
 @layer base {
+  /* Links to #anchors stop below the sticky header, not under it. */
+  html {
+    scroll-padding-top: 6rem;
+  }
+
   body {
     background-color: var(--paper);
     color: var(--ink);
