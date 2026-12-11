@@ -5,9 +5,10 @@ export const SITE = {
   newsletterUrl: 'https://cajondegarabatos.substack.com',
   subscribeUrl: 'https://cajondegarabatos.substack.com/subscribe',
   feedUrl: 'https://cajondegarabatos.substack.com/feed',
-  // Paste the Tally or Google Forms embed URL here to show the class-interest
-  // form on the Talleres page, e.g. 'https://tally.so/embed/abc123?hideTitle=1'.
-  interestFormUrl: null as string | null,
+  // Tally form IDs for the class-interest form on the Talleres page: the code
+  // at the end of the share link (https://tally.so/r/EqPl7o → 'EqPl7o').
+  // A language set to null shows a "subscribe to the newsletter" button instead.
+  interestForm: { es: 'EqPl7o', en: null } as Record<'es' | 'en', string | null>,
   // Cloudflare Web Analytics site token (cookie-free visitor counts, no
   // consent banner needed). Shown in the snippet Cloudflare gives you.
   // The two reading-list pages in public/ carry their own copy of the snippet.

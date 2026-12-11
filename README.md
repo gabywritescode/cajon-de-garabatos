@@ -22,7 +22,7 @@ All the interface copy for both languages is in `src/i18n/index.ts`. Slugs are i
 |---|---|
 | Copy for both languages | `src/i18n/index.ts` |
 | Workshops (the next one goes on the noticeboard automatically) | `src/data/workshops.ts` |
-| Class-interest form (Tally / Google Forms embed URL) | `interestFormUrl` in `src/site.config.ts` |
+| Class-interest form (Tally form ID per language) | `interestForm` in `src/site.config.ts` |
 | Sobre mí text (highlighted placeholders) | `src/views/About.astro` |
 | Colours (brand palette) | top of `src/styles/global.css` |
 | Fonts (Merriweather + Merriweather Sans) | `fonts` in `astro.config.mjs` |

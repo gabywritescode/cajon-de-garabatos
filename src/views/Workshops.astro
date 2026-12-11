@@ -14,6 +14,10 @@ interface Props {
 const { lang } = Astro.props;
 const t = UI[lang];
 const workshops = upcomingWorkshops();
+const formId = SITE.interestForm[lang];
+const formSrc = formId
+  ? `https://tally.so/embed/${formId}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`
+  : null;
 ---
 
 <BaseLayout title={t.workshopsTitle} description={t.workshopsDescription} page="workshops">
@@ -60,13 +64,18 @@ const workshops = upcomingWorkshops();
       <h2 id="interest" class="font-display text-xl font-bold sm:text-2xl">{t.interestTitle}</h2>
       <p class="mt-[1.6rem] max-w-xl">{t.interestBody}</p>
       {
-        SITE.interestFormUrl ? (
-          <iframe
-            src={SITE.interestFormUrl}
-            title={t.interestTitle}
-            loading="lazy"
-            class="mt-6 h-[34rem] w-full border-0"
-          />
+        formSrc ? (
+          <div class="bg-paper mt-[1.6rem] -ml-6 rounded-sm px-4 py-2 sm:-ml-4 sm:px-6">
+            <iframe
+              data-tally-src={formSrc}
+              src={formSrc}
+              title={t.interestTitle}
+              loading="lazy"
+              width="100%"
+              height="520"
+              class="block w-full border-0"
+            />
+          </div>
         ) : (
           <>
             <p class="text-ink-soft mt-[1.6rem] max-w-xl">{t.interestSoon}</p>
@@ -79,3 +88,19 @@ const workshops = upcomingWorkshops();
     </div>
   </section>
 </BaseLayout>
+
+{/* Tally's helper resizes the form to fit its questions (no inner scrollbar). */}
+<script is:inline>
+  (function () {
+    function load() {
+      if (!document.querySelector('iframe[data-tally-src]')) return;
+      if (window.Tally) return window.Tally.loadEmbeds();
+      if (document.querySelector('script[src="https://tally.so/widgets/embed.js"]')) return;
+      var s = document.createElement('script');
+      s.src = 'https://tally.so/widgets/embed.js';
+      s.onload = function () { window.Tally && window.Tally.loadEmbeds(); };
+      document.body.appendChild(s);
+    }
+    document.addEventListener('astro:page-load', load);
+  })();
+</script>
