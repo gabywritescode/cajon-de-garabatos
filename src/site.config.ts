@@ -8,7 +8,7 @@ export const SITE = {
   // Tally form IDs for the class-interest form on the Talleres page: the code
   // at the end of the share link (https://tally.so/r/EqPl7o → 'EqPl7o').
   // A language set to null shows a "subscribe to the newsletter" button instead.
-  interestForm: { es: 'EqPl7o', en: null } as Record<'es' | 'en', string | null>,
+  interestForm: { es: 'EqPl7o', en: 'q5bG12' } as Record<'es' | 'en', string | null>,
   // Cloudflare Web Analytics site token (cookie-free visitor counts, no
   // consent banner needed). Shown in the snippet Cloudflare gives you.
   // The two reading-list pages in public/ carry their own copy of the snippet.
